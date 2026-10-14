@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Ken 👋
 
-<!--
-**kenteramoto4-web/kenteramoto4-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (Data Science) Student at the Cambodia Academy of Digital Technology (CADT).  
+Focusing on Relational Database Architecture, Analytical SQL, and Python Data Pipelines.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,c,mysql,sqlite,js,html,css,bash,git,github,vscode,linux,ubuntu&perline=7" alt="Technical Skills" />
+  </a>
+</p>
+
+---
+
+### Projects
+
+* **[SpotQuery](https://github.com/kenteramoto4-web/SpotQuery)** — Interactive Phnom Penh venue discovery and multi-criteria filtering application built with Python, Streamlit, and Pandas.
+
+---
+
+### Contact & Links
+
+* **LinkedIn**: [linkedin.com/in/teramoto-ken](https://linkedin.com/in/teramoto-ken)
+* **GitHub**: [github.com/kenteramoto4-web](https://github.com/kenteramoto4-web)
