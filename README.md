@@ -1,27 +1,21 @@
-# Hi there, I'm Ken 👋
+### Hi,
 
-Computer Science (Data Science) Student at the Cambodia Academy of Digital Technology (CADT).  
-Focusing on Relational Database Architecture, Analytical SQL, and Python Data Pipelines.
+B.S. Computer Science (Data Science) @ Cambodia Academy of Digital Technology (CADT) in Phnom Penh.
 
 ---
 
 ### Technical Skills
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,c,mysql,sqlite,js,html,css,bash,git,github,vscode,linux,ubuntu&perline=7" alt="Technical Skills" />
-  </a>
-</p>
+[![Technical Skills](https://skillicons.dev/icons?i=mysql,py,html,css,cpp,c,git,github,vscode,linux)](https://skillicons.dev)
 
 ---
 
 ### Projects
 
-* **[SpotQuery](https://github.com/kenteramoto4-web/SpotQuery)** — Interactive Phnom Penh venue discovery and multi-criteria filtering application built with Python, Streamlit, and Pandas.
+- **InternLens KH** *(In Progress)*: Year 2 team project combining a MySQL database and static web interface to organize Phnom Penh tech internship requirements and compare skill gaps.
 
 ---
 
 ### Contact & Links
 
-* **LinkedIn**: [linkedin.com/in/teramoto-ken](https://linkedin.com/in/teramoto-ken)
-* **GitHub**: [github.com/kenteramoto4-web](https://github.com/kenteramoto4-web)
+- **LinkedIn:** [linkedin.com/in/teramoto-ken](https://linkedin.com/in/teramoto-ken)
