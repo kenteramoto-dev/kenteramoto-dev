@@ -12,7 +12,7 @@ B.S. Computer Science (Data Science) @ Cambodia Academy of Digital Technology (C
 
 ### Projects
 
-- **InternLens KH** *(In Progress)*: Year 2 team project combining a MySQL database and static web interface to organize Phnom Penh tech internship requirements and compare skill gaps.
+- **InternLens**: Year 2 team project combining a MySQL database and static web interface to organize Phnom Penh tech internship requirements and compare skill gaps.
 
 ---
 
