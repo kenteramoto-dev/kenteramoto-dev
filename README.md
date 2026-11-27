@@ -19,3 +19,4 @@ B.S. Computer Science (Data Science) @ Cambodia Academy of Digital Technology (C
 ### Contact & Links
 
 - **LinkedIn:** [linkedin.com/in/teramoto-ken](https://linkedin.com/in/teramoto-ken)
+- **Telegram:** [t.me/KenTeramoto](https://t.me/KenTeramoto)
